@@ -106,16 +106,16 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'apiSidebar',
           label: 'API Reference',
-          docsPluginId: 'api'
+          docsPluginId: 'api',
         },
         {
-          href: 'mailto:contact@tscircuit.com',
-          label: 'Support',
+          href: 'https://tscircuit.com/editor',
+          label: 'Try Online',
           position: 'right',
         },
         {
-          href: 'https://tscircuit.com/trending',
-          label: 'Find Packages',
+          href: 'https://discord.com/invite/V7FGE5ZCbA',
+          label: 'Discord',
           position: 'right',
         },
         {
